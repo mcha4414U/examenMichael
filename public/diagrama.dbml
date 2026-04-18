@@ -1,0 +1,13 @@
+
+Table habitacion {
+  id int [pk, increment]
+
+  numero varchar
+  piso int
+  tipo varchar
+  precio decimal
+  foto varchar
+
+  created_at timestamp
+  updated_at timestamp
+}
